@@ -57,7 +57,7 @@ dev = [
     "pika==1.5.1",
     "port-for==1.1.1",
     "pytest==9.2.0",
-    "pytest-xdist==3.8.0",
+    "pytest-xdist==3.9.0",
     "towncrier==26.9.0",
 ]
 release = [
